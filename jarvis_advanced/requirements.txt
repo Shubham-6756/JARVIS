@@ -1,0 +1,8 @@
+customtkinter
+pillow
+google-generativeai
+pyttsx3
+openai
+pyautogui
+SpeechRecognition
+pyaudio
